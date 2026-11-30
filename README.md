@@ -1,63 +1,88 @@
-To-Do List Web Application
+# To-Do List Web Application
 
-**Author: Amina Soltana
+**Author:** Amina Soltana
 
---- 
-Project plan
+---
 
-Project idea
-A cute, aesthetic, interactive web-based To-Do List application.
+## Project Overview
 
-**Planned features**
+A cute, pastel-themed, interactive To-Do List web application designed to help users organise their daily tasks, track their progress and manage deadlines.
 
-- Dynamic Task Creation & Management: Add new tasks, mark them as completed AND delete them dynamically.
-- Visual Progress Tracking: Real-time progress bar and task counter (e.g., `0 / 0`) that updates automatically as tasks are created or completed.
-- Date box A real-time calendar box displaying the current day, day number, month, and year.
-- Local Storage Persistence: Saves tasks locally in the browser so they persist upon page refresh.
-- Input Validation & Error Handling: Prevents empty task submissions and displays helpful inline feedback messages.
+The application combines task management with a statistics dashboard and an interactive calendar.
 
+## Features
 
-[Click here for Wireframe](https://lucid.app/lucidchart/1529da22-c293-440f-abef-e95709ac6f85/edit?viewport_loc=-8%2C62%2C1624%2C831%2C0_0&invitationId=inv_529915e0-e664-4f3c-a017-7af87f54f44e)
+- **Task Management:** Add, edit, complete and delete tasks dynamically.
+- **Progress Tracking:** A progress bar and task counter that update automatically when tasks are completed.
+- **Date Widget:** Displays the current day, date, month and year.
+- **Local Storage:** Saves tasks in the browser so they remain available after refreshing the page.
+- **Input Validation:** Prevents empty task submissions and displays error messages.
+- **Task Filtering:** Filter tasks by all, active or completed.
+- **Task Priorities:** Assign low, medium or high priority to tasks.
+- **Due Dates:** Set deadlines for individual tasks.
+- **Interactive Calendar:** Navigate between months, select dates and view tasks due on specific days.
+- **Overdue Tasks:** Displays unfinished tasks whose deadlines have passed.
+- **Statistics Dashboard:** Displays total, completed, active and high-priority task counts.
+- **Statistics Chart:** Uses Chart.js to visualise task completion statistics.
+- **Random Task Suggestions:** Uses AJAX to retrieve random task suggestions from an external API.
+- **Responsive Layout:** Adapts the dashboard layout to smaller screens.
 
-[Click here for video presentation](https://video.laurea.fi/media/Project+1%3A+DOM+Scripting+recording/0_1gniht7j)
+## Technologies Used
 
-[Click here for published application](https://moonchild030.github.io/Project-1-DOM-Scripting/)
+- **HTML5:** Provides the structure and content of the application.
+- **CSS3:** Custom styling, Flexbox layouts, responsive design and animations.
+- **JavaScript:** Application logic, task management and data handling.
+- **jQuery:** Used for event listeners, DOM manipulation and AJAX requests.
+- **Bootstrap 5:** Used for UI components, modals, collapsible panels and responsive layout.
+- **Chart.js:** Used to create the statistics pie chart.
+- **Font Awesome:** Provides icons for task actions.
+- **Google Fonts:** Uses the Jua font family.
+- **localStorage:** Stores task information in the browser.
+- **DummyJSON API:** Provides random task suggestions through AJAX requests.
 
-**Technologies**
+## How to Use the Application
 
-- HTML: Core semantic markup, input elements, structural containers, and accessibility attributes.
-- CSS: Custom styling, Flexbox layout management, relative/absolute positioning, and Google Fonts (`Jua`).
-- JavaScript: DOM scripting, event listeners, dynamic element rendering, form validation, and state management.
-- Font Awesome: Scalable icons for action buttons (checkmarks, edit, delete).
-- localStorage: Saving task data as JSON strings in the client's web browser for state persistence across browser sessions.
+1. Open the published application using the deployment link.
+2. Enter a task in the input field and click the plus button or press Enter.
+3. Use the More Options section to assign a priority and due date.
+4. Mark tasks as completed using the checkmark button.
+5. Edit or delete tasks using their corresponding action buttons.
+6. Use the filters to display all, active or completed tasks.
+7. Open the Statistics panel to view task statistics and the chart.
+8. Open the Calendar panel to navigate between months and view tasks due on selected dates.
+9. Check the overdue section to see unfinished tasks with past deadlines.
+10. Use the Suggest a Task button to retrieve a random task suggestion.
+11. Refresh the page to confirm that tasks are saved using localStorage.
 
+## External Resources
 
-**How to use the application**
+- [Bootstrap](https://getbootstrap.com/)
+- [jQuery](https://jquery.com/)
+- [Chart.js](https://www.chartjs.org/)
+- [DummyJSON API](https://dummyjson.com/)
+- [Font Awesome](https://fontawesome.com/)
+- [Google Fonts – Jua](https://fonts.google.com/specimen/Jua)
+- [W3Schools](https://www.w3schools.com/)
 
-1. Open the published application using the GitHub Pages link provided above.
-2. View the automatically populated date widget in the top-left corner.
-3. Type a task name into the "Add a new task..." input field and click the **`+`** button or press **Enter**.
-4. Click the circular checkmark icon to mark a task as completed (or unmark it).
-5. Observe the progress bar and counter updating in real time as tasks are modified.
-6. Refresh or reopen the page to confirm that saved tasks persist in the browser via `localStorage`.
+Images:
+- Strawberry image: Pinterest
+- Monchhichi image: Pinterest
+- Background image editing: remove.bg
 
-**Self assessment:**
+## AI Usage Disclosure
 
-Personally I found the project quite fun and enjoyable to do. There were some stuff I needed to ask my partner how to do like how to add a slash to the code. I also found struggling how to make tyhe checkmarks work and howto add suffixes. I also really liked going through the internet and trying to find different cute fonts to use for my project and different pictures. I learned a lot and maybe in the future I'll have the time to edit the project and add an edit feature to it and add some complexity if you can even do that. 
+AI tools were used as supporting resources during development. They helped with debugging HTML nesting structures, understanding CSS Flexbox and responsive layouts, and developing additional JavaScript functionality.
 
-**Some of the sources I used for code and pictures:**
-Font Awesome (n.d.) Icon Library CDN v6.5.1. Available at: https://fontawesome.com (Accessed: 22 October 2026).
+AI assistance was also used to explain programming concepts and identify errors in code. The suggested changes were reviewed, tested and adapted during development. The application was not generated entirely by AI.
 
-Gemini (2026) Assisted in debugging HTML nesting structures, resolving CSS flexbox alignment issues. AI tool usage log.
+## Self-Assessment
 
-Google Fonts (n.d.) Jua Font Family. Available at: https://fonts.google.com/specimen/Jua (Accessed: 24 October 2026).
+I found this project enjoyable because I was able to develop my original To-Do List into a more advanced application.
 
-Pinterest (n.d.a) Monchichi. Available at: https://pin.it/2knVUNMAj (Accessed: 26 October 2026).
+One of the biggest challenges was understanding how different JavaScript files could work together and how to implement additional features without breaking the existing functionality.
 
-Pinterest (n.d.b) Strawberry picture. Available at: https://pin.it/3kcMU04qx (Accessed: 26 October 2026).
+I learned more about jQuery, AJAX, DOM manipulation, Bootstrap and external libraries such as Chart.js. I also gained more experience working with APIs and creating an interactive calendar.
 
-Remove.bg (n.d.) Remove image background. Available at: https://www.remove.bg/upload (Accessed: 26 October 2026).
+I especially enjoyed designing the application's appearance, finding suitable fonts and images, and making the interface consistent with the pastel aesthetic.
 
-Stack Overflow (2012) How to add st, nd, rd, and th ordinal suffix to a number, 24 October. Available at: https://stackoverflow.com/questions/13627308/add-st-nd-rd-and-th-ordinal-suffix-to-a-number (Accessed: 24 October 2026).
-
-W3Schools (n.d.) JavaScript HTML DOM innerHTML. Available at: https://www.w3schools.com/jsref/prop_html_innerhtml.asp (Accessed: 20 October 2026).
+Overall, this project helped me understand how different web technologies can be combined to create a more complete and interactive application.
