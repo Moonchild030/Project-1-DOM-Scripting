@@ -59,7 +59,7 @@ body {
 
 .datetime {
     width: 40%;
-    height: 100px;
+    height: 120px;
     background-color: #FFF8F8;
     border: 4px solid #FFCAD8;
     border-radius: 25px;
@@ -105,6 +105,21 @@ body {
     flex: 5;
 } 
     
+
+/* Styles the dashboard cards */
+.dashboard-card {
+    background-color: #fff0f5;
+    border: 2px solid #f3c6d5;
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 15px;
+    color: #c47d96;
+    font-family: "Jua", sans-serif;
+}
+
+
+
+
 /*PROGRESS BAR & COUNTER SECTION*/ 
 /* Wrapper for the progress section */
 .progressionbar {
@@ -207,8 +222,7 @@ body {
 }
 
 .add-button {
-    width: 18%;
-    height: 40px;
+    padding: 8px 25px;
     border-radius: 18px;
     font-size: 24px;
     background-color: rgba(241, 190, 198, 0.652);
@@ -223,6 +237,8 @@ body {
 
 .add-button:hover, .add-button:focus {
     background-color: rgb(255, 195, 203);
+    padding: 10px 27px;
+    
 }
 
 .add-button:active {
@@ -245,6 +261,11 @@ body {
     margin-bottom: 8px;
 }
 
+
+
+html{
+scrollbar-color:rgba(241, 190, 198, 0.652) #F7E1E8;
+}
 /* Checkmark completion toggle button */
 .checkmark {
     width: 20px;
@@ -285,10 +306,12 @@ body {
 }
 
 .task-name-text {
-    flex: 1;
+       flex: 1;
+    min-width: 0;
     font-size: 16px;
     color: rgb(194, 140, 158);
-    word-break: break-all;
+    overflow-wrap: break-word;
+    word-break: normal;
 }
 
 .task-icons {
@@ -316,4 +339,512 @@ body {
 .completed-text {
     text-decoration: line-through;
     opacity: 0.6;
+}
+
+
+#confirmDeleteButton {
+    background-color: #ee85a1;
+    color: white;
+    border: 2px solid #FDBDCE;
+    border-radius: 15px;
+    padding: 7px 14px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+
+
+/* MORE OPTIONS BUTTON */
+
+/* Styles the button that expands additional task settings */
+#toggleTaskOptions {
+    background-color: #fceaf0;
+    color: #c47d96;
+    border: 2px solid #FDBDCE;
+    border-radius: 12px;
+    padding: 5px 12px;
+    margin-top: 8px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+/* Changes the button colour when hovered */
+#toggleTaskOptions:hover {
+    background-color: #f7c4d2;
+    color: white;
+}
+
+/* COLLAPSIBLE TASK OPTIONS */
+
+/* Hides the priority and due-date fields initially */
+#taskOptions {
+    display: none;
+    width: 100%;
+    margin-top: 10px;
+    gap: 12px;
+}
+
+/* Adds spacing between the labels and their inputs */
+#taskOptions label {
+    color: #c47d96;
+    margin-bottom: 4px;
+}
+
+
+
+/* Styles the Priority and Due date labels */
+.task-options label {
+    color: #c47d96; /* Pink label text */
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* PRIORITY BADGES */
+/* General styling shared by all priority labels */
+.task-priority {
+    padding: 3px 9px; /* Adds space inside the badge */
+    border-radius: 12px; /* Makes the corners rounded */
+    font-size: 11px; /* Controls the text size */
+    font-weight: bold; /* Makes the priority text stand out */
+    display: inline-block; /* Keeps the badge fitted around its text */
+}
+/* Green styling for low-priority tasks */
+.priority-low {
+    background-color: #e3f1df;
+    color: #69966b;
+}
+/* Yellow styling for medium-priority tasks */
+.priority-medium {
+    background-color: #fff0c9;
+    color: #b28a38;
+}
+/* Pink styling for high-priority tasks */
+.priority-high {
+    background-color: #f9d5dc;
+    color: #c65e79;
+}
+
+
+
+/* PRIORITY DROPDOWN */
+/* Styles the priority selection box */
+#taskPriority {
+    color: #c47d96; /* Pink text */
+    background-color: #fff8f8; /* Soft pink-white background */
+    border: 2px solid #f1bec6;
+    border-radius: 12px;
+}
+
+/* Styles the priority options inside the dropdown */
+#taskPriority option {
+    color: #c47d96;
+    background-color: #fff8f8;
+}
+
+/* DUE DATE INPUT */
+
+/* Styles the date input text and background */
+#taskDueDate {
+    color: #c47d96; /* Pink date text */
+    background-color: #fff8f8;
+    border: 2px solid #f1bec6;
+    border-radius: 12px;
+}
+
+/* Changes the calendar icon colour where supported by the browser */
+#taskDueDate::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+
+/* TASK FILTER BUTTONS */
+
+/* General styling shared by all filter buttons */
+.filter-button {
+    background-color: #FFF8F8; /* Light pink-white background */
+    color: #ee85a1; /* Pink text */
+    border: 2px solid #FDBDCE; /* Pink border */
+    border-radius: 15px; /* Rounds the corners */
+    padding: 6px 14px; /* Adds space inside the buttons */
+    cursor: pointer; /* Changes cursor when hovering */
+    transition: 0.2s ease; /* Makes colour changes smoother */
+}
+
+/* Styling for the currently selected filter button */
+.filter-button.active {
+    background-color: #ee85a1; /* Darker pink background */
+    color: white; /* White text for contrast */
+    border-color: #ee85a1; /* Matches the border to the background */
+    font-weight: bold; /* Makes selected filter stand out */
+}
+
+/* Hover effect when the user moves over a filter button */
+.filter-button:hover {
+    background-color: #f7c4d2; /* Changes background to a stronger pink */
+    color: white; /* Changes text to white */
+    padding: 8px 16px;
+}
+
+
+/* TASK LIST CONTAINERS */
+
+/* Styles the individual box surrounding each task */
+.task-container {
+    background-color: rgba(255, 227, 236, 0.351); /* Transparent pastel pink background */
+    padding: 8px; /* Adds space between the content and the box edges */
+    width: 100%; /* Makes the task box fill the available width */
+    min-height: 60px; /* Ensures enough height for task details */
+    height: auto; /* Allows the box to grow when content needs more space */
+    border: 3px solid rgba(241, 190, 198, 0.652); /* Adds a soft pink border */
+    border-radius: 20px; /* Creates rounded corners */
+    display: flex; /* Places task elements in a row */
+    align-items: center; /* Vertically aligns the task elements */
+    margin: 8px 0; /* Adds space above and below each task */
+}
+
+/* Layout for the task name, details and icons */
+.task-name {
+    display: flex; /* Places task information and icons next to each other */
+    flex: 1; /* Uses the remaining available width */
+    min-width: 0; /* Allows the content to shrink without overflowing */
+    align-items: center; /* Vertically aligns the content */
+    gap: 8px; /* Adds space between task information and icons */
+    margin-left: 10px; /* Adds space after the checkmark */
+}
+
+/* Groups the task name, priority and due date together */
+.task-information {
+    display: flex; /* Uses flexbox for layout */
+    flex-direction: column; /* Places the task name above its details */
+    flex: 1; /* Uses the available width */
+    min-width: 0; /* Prevents text from overflowing */
+}
+
+/* Styles the actual task name text */
+.task-name-text {
+    font-size: 16px; /* Sets the task text size */
+    color: rgb(194, 140, 158); /* Soft pink text */
+    overflow-wrap: anywhere; /* Allows long task names to wrap */
+    word-break: normal; /* Prevents words breaking unnecessarily */
+    margin-bottom: 4px; /* Adds space below the task name */
+}
+
+/* Positions the priority and due-date badges */
+.task-details {
+    display: flex; /* Places badges next to each other */
+    flex-wrap: wrap; /* Allows badges to move onto another line */
+    align-items: center; /* Vertically aligns the badges */
+    gap: 8px; /* Adds space between the badges */
+}
+
+/* Positions the edit and delete icons */
+.task-icons {
+    display: flex; /* Places icons next to each other */
+    flex-shrink: 0; /* Prevents icons from becoming compressed */
+    margin-right: 4px; /* Adds space on the right */
+    font-size: 14px; /* Sets icon size */
+    gap: 6px; /* Adds space between icons */
+    color: rgb(215, 156, 176); /* Pink icon colour */
+}
+
+/* DUE DATE BADGE */
+
+/* Styles the due-date label displayed next to the priority */
+.task-due-date {
+    background-color: #fceaf0; /* Light pink background */
+    color: #c47d96; /* Darker pink text */
+    padding: 3px 9px; /* Adds space around the text */
+    border-radius: 12px; /* Creates rounded corners */
+    font-size: 11px; /* Makes the text slightly smaller */
+    display: inline-block; /* Keeps the badge fitted around its text */
+}
+
+
+/* TASK DETAILS LAYOUT */
+
+/* Controls the spacing and alignment between priority and due-date badges */
+.task-details {
+    display: flex; /* Places the badges next to each other */
+    flex-wrap: wrap; /* Moves badges to another line if there isn't enough space */
+    align-items: center; /* Vertically aligns the badges */
+    gap: 7px; /* Adds space between the badges */
+    margin-top: 3px; /* Adds a little space above the badges */
+}
+
+
+/* RANDOM TASK SUGGESTION SECTION */
+
+/* Controls the layout of the suggestion section */
+.suggestion-section {
+    width: 100%;
+    text-align: center;
+    margin-top: -10px;
+}
+
+/* Styles the button used to request a random task */
+#suggestTaskButton {
+    background-color: #ee85a1;
+    color: white;
+    border: 2px solid #FDBDCE;
+    border-radius: 15px;
+    padding: 10px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* Changes the button appearance when hovered */
+#suggestTaskButton:hover {
+    background-color: #f7a9bd;
+    padding: 12px 18px;
+}
+
+/* Styles the text displaying the suggested task */
+#suggestionMessage {
+    color: #c47d96;
+    font-size: 17px;
+    margin-top: 17px;
+}
+
+/* Styles the "Save changes" button in the edit task modal */
+#saveEditedTask {
+    background-color: #ee85a1;
+    color: white;
+    border: 2px solid #FDBDCE;
+    border-radius: 15px;
+    padding: 7px 14px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* Styles the "Cancel" button in the edit modal */
+.btnsecondary {
+    background-color: #fceaf0;
+    color: #c47d96;
+    border: 2px solid #FDBDCE;
+    border-radius: 15px;
+    padding: 7px 14px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+
+/* Changes the edit modal title */
+.modal-title {
+    color: #c47d96;
+}
+
+.modal-body {
+    color: #c47d96;
+    font-family: 'Jua';
+    font-size: 16px;
+}
+
+/* Changes the text inside the input fields */
+.modal-body .form-control,
+.modal-body .form-select {
+    color: #c47d96;
+}
+
+
+/* Styles the "Cancel" button in the delete confirmation modal */
+.btncancel {
+    background-color: #fceaf0;
+    color: #c47d96;
+    border: 2px solid #FDBDCE;
+    border-radius: 15px;
+    padding: 7px 14px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.dashboard {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.dashboard .container {
+    flex: 0 0 380px;
+    width: 380px;
+    margin: 0;
+}
+/* Controls the statistics panel width */
+#statisticsCard {
+    flex: 0 0 190px;
+}
+
+/* Controls the calendar panel width */
+#calendarCard {
+    flex: 0 0 350px;
+}
+
+/* Gives the calendar card additional height and width */
+#calendarCard .dashboard-card {
+    width: 100%;
+    min-height: 480px;
+    padding: 22px;
+}
+
+/* Styles the visible dashboard cards */
+.dashboard-panel .dashboard-card {
+    width: 100%;
+    min-height: 300px;
+    padding: 20px;
+    background-color: #fff0f5;
+    border: 2px solid #f3c6d5;
+    border-radius: 20px;
+    color: #c47d96;
+}
+
+/* Styles the container holding the Statistics and Calendar buttons */
+.dashboard-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+/* Styles both dashboard buttons */
+.dashboard-buttons button {
+    background-color: #fce4ec;
+    color: #c47d96;
+    border: 2px solid #f3c6d5;
+    border-radius: 15px;
+    padding: 8px 18px;
+    font-family: 'Jua', sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Changes the button appearance when the user hovers over it */
+.dashboard-buttons button:hover {
+    background-color: #f3c6d5;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Adds a small shrinking effect when the button is clicked */
+.dashboard-buttons button:active {
+    transform: scale(0.96);
+}
+
+.statistics-chart {
+    width: 100%;
+    max-width: 180px;
+    margin: 20px auto;
+}
+
+/* CALENDAR STYLING */
+
+/* Controls the calendar month heading and navigation */
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.calendar-header h4 {
+    color: #c47d96;
+    font-size: 20px;
+}
+
+/* Styles the calendar grid */
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 5px;
+    text-align: center;
+    width: 100%;
+}
+
+/* Styles weekday names */
+.calendar-weekday {
+    color: #bd7892;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+/* Styles the numbered date buttons */
+.calendar-date {
+    width: 100%;
+    min-height: 38px;
+    background-color: #fff7fa;
+    border: 1px solid #f3c6d5;
+    border-radius: 10px;
+    color: #c47d96;
+    font-family: 'Jua', sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    padding: 5px;
+    appearance: none;
+    position: relative;
+    z-index: 1;
+    pointer-events: auto;
+    touch-action: manipulation;
+}
+
+.calendar-empty {
+    min-height: 38px;
+}
+
+/* Hover effect for calendar dates */
+.calendar-date:hover {
+    background-color: #fce4ec;
+    border-color: #e8a1b5;
+}
+
+/* Highlights calendar dates that have tasks */
+.calendar-date.has-tasks {
+    background-color: #f3c6d5;
+    border: 2px solid #e8a1b5;
+    font-weight: bold;
+}
+
+/* Highlights the currently selected date */
+.calendar-date.selected-date {
+    background-color: #c47d96;
+    color: white;
+    border-color: #c47d96;
+}
+
+.calendar-task-section{
+    padding: 10px;
+}
+
+/* Styling for arrow buttons on Calendar card */
+.calendar-header button{
+    background-color: #fce4ec;
+    color: #c47d96;
+    border: 2px solid #f3c6d5;
+    border-radius: 15px;
+    padding: 8px 18px;
+    font-family: 'Jua', sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.calendar-header button:hover {
+    background-color:#c47d96;
+    color: white;
+    border-color: #c47d96;
+}
+
+.calendar-header button:active {
+    transform: scale(0.96);
+}
+
+.overdue-section {
+   margin-top: 10px;
 }
