@@ -71,8 +71,8 @@ Images:
 
 
 Links to videos:
-https://video.laurea.fi/media/Project+1%3A+DOM+Scripting+recording/0_1gniht7j
-https://video.laurea.fi/media/TODOLIST/0_1obfq93d
+1st video for original todolist: https://video.laurea.fi/media/Project+1%3A+DOM+Scripting+recording/0_1gniht7j
+2nd video for advanced version: https://video.laurea.fi/media/TODOLIST/0_1obfq93d
 
 
 ## AI Usage Disclosure
