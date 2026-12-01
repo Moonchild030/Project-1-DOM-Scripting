@@ -69,6 +69,12 @@ Images:
 - Monchhichi image: Pinterest
 - Background image editing: remove.bg
 
+
+Links to videos:
+https://video.laurea.fi/media/Project+1%3A+DOM+Scripting+recording/0_1gniht7j
+https://video.laurea.fi/media/TODOLIST/0_1obfq93d
+
+
 ## AI Usage Disclosure
 
 AI tools were used as supporting resources during development. They helped with debugging HTML nesting structures, understanding CSS Flexbox and responsive layouts, and developing additional JavaScript functionality.
