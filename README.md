@@ -74,6 +74,7 @@ Links to videos and wireframe:
 1st video for original todolist: https://video.laurea.fi/media/Project+1%3A+DOM+Scripting+recording/0_1gniht7j
 2nd video for advanced version: https://video.laurea.fi/media/TODOLIST/0_1obfq93d
 Wireframe: https://lucid.app/lucidchart/71d505f2-aff7-40df-85c5-54870a40abbf/edit?viewport_loc=-1046%2C-164%2C3744%2C1970%2C0_0&invitationId=inv_582bcbdc-3635-4cf6-8461-0fbb6177c5d2
+githubpage: https://moonchild030.github.io/Project-1-DOM-Scripting/
 
 
 <img width="1275" height="1150" alt="image" src="https://github.com/user-attachments/assets/01e8b4ed-6500-4035-be16-c0eb0065d820" />
